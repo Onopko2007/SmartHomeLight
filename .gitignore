@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+*.spec
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Data files (keep structure but not content)
+data/*.json
+!data/.gitkeep
+data/*.pkl
+!data/.gitkeep
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
